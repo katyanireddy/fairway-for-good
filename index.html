@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fairway for Good — Golf. Give. Win.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ─── NAV ─── -->
+  <nav>
+    <a class="nav-logo" href="#">Fairway<span>.</span>for<span>.</span>Good</a>
+    <ul class="nav-links">
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#charity">Charities</a></li>
+      <li><a href="#draw">Draw Engine</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+    </ul>
+    <a class="nav-cta" href="#pricing">Start Today</a>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" style="padding: 0;">
+    <div class="hero-bg"></div>
+    <div class="hero-grain"></div>
+    <div class="hero-left">
+      <p class="hero-eyebrow">Every swing funds a future</p>
+      <h1>Play well.<br><em>Give more.</em><br>Win big.</h1>
+      <p class="hero-desc">The world's first golf subscription platform where your performance powers charitable giving — and earns you a seat at the monthly prize draw.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#pricing">Subscribe Now</a>
+        <a class="btn-ghost" href="#how">See how it works</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-stats-card">
+        <div class="stat-row">
+          <span class="stat-label">Prize Pool · This Month</span>
+          <span class="stat-value"><span class="unit">£</span><span id="pool-counter">0</span></span>
+          <span class="stat-sub">Jackpot carries forward if unclaimed</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">Donated to Charity · 2025</span>
+          <span class="stat-value"><span class="unit">£</span><span id="charity-counter">0</span></span>
+          <span class="stat-sub">Across 18 partner charities</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">Active Members</span>
+          <span class="stat-value"><span id="member-counter">0</span><span style="font-size:1.4rem;color:var(--gold);">+</span></span>
+          <span class="stat-sub">Golfers making a difference</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TICKER ─── -->
+  <div class="ticker">
+    <div class="ticker-inner" id="ticker-inner"></div>
+  </div>
+
+  <!-- ─── HOW IT WORKS ─── -->
+  <section class="how" id="how">
+    <p class="section-label reveal">Platform Overview</p>
+    <h2 class="reveal">It's refreshingly<br><em>simple.</em></h2>
+    <div class="how-grid">
+      <div class="how-steps reveal">
+        <div class="step">
+          <span class="step-num">01</span>
+          <div class="step-content">
+            <div class="step-title">Subscribe</div>
+            <p class="step-desc">Choose monthly or yearly. A portion of your fee goes directly to your chosen charity, another portion builds the communal prize pool.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <div class="step-content">
+            <div class="step-title">Log Your Scores</div>
+            <p class="step-desc">Enter your last 5 Stableford scores (1–45). Your rolling score history is your draw ticket — updated after every round.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <div class="step-content">
+            <div class="step-title">Monthly Draw</div>
+            <p class="step-desc">Numbers are drawn from your score history. Match 3, 4, or all 5 to win a share of the prize pool. The jackpot rolls over if unclaimed.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-num">04</span>
+          <div class="step-content">
+            <div class="step-title">Impact Tracked</div>
+            <p class="step-desc">Your dashboard shows exactly how much you've contributed to charity, every draw you've entered, and your winnings at a glance.</p>
+          </div>
+        </div>
+      </div>
+      <div class="how-visual reveal">
+        <div class="score-card">
+          <div class="score-card-header">
+            <span class="score-card-title">Your Score Ledger · J. Mitchell</span>
+            <span class="score-pill">✓ Draw Eligible</span>
+          </div>
+          <div class="scores-list">
+            <div class="score-row latest">
+              <span class="score-row-date">Mar 18, 2026</span>
+              <span class="score-row-val">34</span>
+              <span class="score-row-badge">Latest</span>
+            </div>
+            <div class="score-row">
+              <span class="score-row-date">Mar 04, 2026</span>
+              <span class="score-row-val">27</span>
+            </div>
+            <div class="score-row">
+              <span class="score-row-date">Feb 20, 2026</span>
+              <span class="score-row-val">31</span>
+            </div>
+            <div class="score-row">
+              <span class="score-row-date">Feb 09, 2026</span>
+              <span class="score-row-val">22</span>
+            </div>
+            <div class="score-row">
+              <span class="score-row-date">Jan 28, 2026</span>
+              <span class="score-row-val">38</span>
+            </div>
+          </div>
+          <div class="prize-preview">
+            <div class="prize-row">
+              <span class="prize-label">5-Number Jackpot</span>
+              <span class="prize-amount">£4,200</span>
+            </div>
+            <div class="prize-row">
+              <span class="prize-label">4-Number Match</span>
+              <span class="prize-amount">£3,675</span>
+            </div>
+            <div class="prize-row">
+              <span class="prize-label">3-Number Match</span>
+              <span class="prize-amount">£2,625</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CHARITY ─── -->
+  <section class="charity" id="charity">
+    <p class="section-label reveal">The Heart of the Platform</p>
+    <div class="charity-layout">
+      <div class="charity-text reveal">
+        <h2>Your game.<br><em>Their future.</em></h2>
+        <p>We built this platform backwards from a traditional golf app. Instead of treating charity as an afterthought, it's the engine. Minimum 10% of every subscription goes directly to your chosen cause — and you can give more.</p>
+        <p>Choose from our curated directory of vetted charities spanning health, environment, youth sport, and community development. Switch anytime.</p>
+        <div class="charity-meter-wrap">
+          <div class="meter-label">
+            <span>Subscription Allocation</span>
+            <span>10% → 100%</span>
+          </div>
+          <div class="meter-bar">
+            <div class="meter-fill" id="charity-meter" style="width: 10%;"></div>
+          </div>
+          <div class="allocation-row">
+            <div class="allocation-item">
+              <div class="allocation-label">Min Charity</div>
+              <div class="allocation-val">10<span>%</span></div>
+            </div>
+            <div class="allocation-item">
+              <div class="allocation-label">Prize Pool</div>
+              <div class="allocation-val">70<span>%</span></div>
+            </div>
+            <div class="allocation-item">
+              <div class="allocation-label">Platform</div>
+              <div class="allocation-val">20<span>%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="charity-cards reveal">
+        <div class="charity-card">
+          <div class="charity-icon">🌱</div>
+          <div>
+            <div class="charity-card-name">Woodland Trust</div>
+            <div class="charity-card-cat">Environment &amp; Conservation</div>
+          </div>
+          <div class="charity-card-pct">10%</div>
+        </div>
+        <div class="charity-card">
+          <div class="charity-icon">⚽</div>
+          <div>
+            <div class="charity-card-name">Youth Sport Trust</div>
+            <div class="charity-card-cat">Youth Development</div>
+          </div>
+          <div class="charity-card-pct">10%</div>
+        </div>
+        <div class="charity-card">
+          <div class="charity-icon">🏥</div>
+          <div>
+            <div class="charity-card-name">British Heart Foundation</div>
+            <div class="charity-card-cat">Health &amp; Wellbeing</div>
+          </div>
+          <div class="charity-card-pct">10%</div>
+        </div>
+        <div class="charity-card charity-more">
+          + 15 more charities
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── DRAW ENGINE ─── -->
+  <section class="draw" id="draw">
+    <p class="section-label reveal">Monthly Draw</p>
+    <div class="draw-grid">
+      <div class="draw-intro reveal">
+        <h2>The draw<br><em>engine.</em></h2>
+        <p>Once a month, five numbers are drawn from within the Stableford range (1–45). Your five logged scores are your entry. Match three or more to win your tier of the prize pool.</p>
+        <p>The jackpot rolls over each month until a 5-match winner is found. The draw can use standard random generation, or an algorithm weighted by the frequency of scores across all members.</p>
+        <div class="prize-tiers">
+          <div class="tier-row">
+            <span class="tier-match">5</span>
+            <span class="tier-name">Five-number jackpot match</span>
+            <span class="tier-pct">40% pool</span>
+            <span class="tier-badge">Rolls over</span>
+          </div>
+          <div class="tier-row">
+            <span class="tier-match">4</span>
+            <span class="tier-name">Four-number match</span>
+            <span class="tier-pct">35% pool</span>
+          </div>
+          <div class="tier-row">
+            <span class="tier-match">3</span>
+            <span class="tier-name">Three-number match</span>
+            <span class="tier-pct">25% pool</span>
+          </div>
+        </div>
+      </div>
+      <div class="draw-sim reveal">
+        <div class="draw-sim-label">Draw Simulator — Try It</div>
+        <div id="user-scores-row" style="margin-bottom: 1rem;">
+          <div class="draw-section-label">Your Numbers</div>
+          <div class="balls-row" id="user-balls">
+            <div class="ball">34</div>
+            <div class="ball">27</div>
+            <div class="ball">31</div>
+            <div class="ball">22</div>
+            <div class="ball">38</div>
+          </div>
+        </div>
+        <div id="drawn-row" style="margin-bottom: 1.5rem;">
+          <div class="draw-section-label">Drawn Numbers</div>
+          <div class="balls-row" id="drawn-balls">
+            <div class="ball">?</div>
+            <div class="ball">?</div>
+            <div class="ball">?</div>
+            <div class="ball">?</div>
+            <div class="ball">?</div>
+          </div>
+        </div>
+        <button class="run-draw-btn" onclick="runDraw()">Run Monthly Draw</button>
+        <div class="draw-result" id="draw-result"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TRUST STRIP ─── -->
+  <div class="trust">
+    <div class="trust-grid">
+      <div class="trust-item reveal">
+        <div class="trust-num"><span id="t1">0</span><span>+</span></div>
+        <div class="trust-desc">Active subscribers this month</div>
+      </div>
+      <div class="trust-item reveal">
+        <div class="trust-num"><span>£</span><span id="t2">0</span><span>k</span></div>
+        <div class="trust-desc">Donated to charity to date</div>
+      </div>
+      <div class="trust-item reveal">
+        <div class="trust-num"><span id="t3">0</span></div>
+        <div class="trust-desc">Partner charities in directory</div>
+      </div>
+      <div class="trust-item reveal">
+        <div class="trust-num"><span id="t4">0</span><span>%</span></div>
+        <div class="trust-desc">PCI-compliant secure payments</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── PRICING ─── -->
+  <section class="pricing" id="pricing">
+    <p class="section-label reveal">Simple Pricing</p>
+    <h2 class="reveal">Two plans.<br><em>One mission.</em></h2>
+    <div class="pricing-grid">
+      <div class="plan-card reveal">
+        <div class="plan-name">Monthly</div>
+        <div class="plan-price"><sup>£</sup>9</div>
+        <div class="plan-cadence">per month, billed monthly</div>
+        <ul class="plan-features">
+          <li>Full score dashboard &amp; history</li>
+          <li>Monthly draw entry (auto)</li>
+          <li>Charity of your choice (10%+)</li>
+          <li>Winner verification portal</li>
+          <li>Cancel anytime</li>
+        </ul>
+        <a class="plan-btn plan-btn-outline" href="#">Get Started</a>
+      </div>
+      <div class="plan-card featured reveal">
+        <div class="plan-badge">Best Value</div>
+        <div class="plan-name">Yearly</div>
+        <div class="plan-price"><sup>£</sup>79</div>
+        <div class="plan-cadence">per year — save £29 annually</div>
+        <ul class="plan-features">
+          <li>Everything in Monthly</li>
+          <li>Priority draw processing</li>
+          <li>Exclusive charity events access</li>
+          <li>Annual giving impact report</li>
+          <li>Lock in today's rate</li>
+        </ul>
+        <a class="plan-btn plan-btn-filled" href="#">Start Yearly Plan</a>
+      </div>
+    </div>
+    <p class="plan-note reveal">Stripe-secured payments · Cancel or pause anytime · 10% minimum goes to charity regardless of plan</p>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Fairway<span>.</span>for<span>.</span>Good</div>
+        <div class="footer-brand-sub">Play well. Give more. Win big.</div>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <div class="footer-col-title">Platform</div>
+          <ul class="footer-links">
+            <li><a href="#">How It Works</a></li>
+            <li><a href="#">Draw Engine</a></li>
+            <li><a href="#">Score Entry</a></li>
+            <li><a href="#">Winner Portal</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Charities</div>
+          <ul class="footer-links">
+            <li><a href="#">Browse Charities</a></li>
+            <li><a href="#">Featured Cause</a></li>
+            <li><a href="#">Impact Reports</a></li>
+            <li><a href="#">Partner With Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Fairway for Good · All rights reserved</span>
+      <span>Payments secured by Stripe · HTTPS enforced</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
